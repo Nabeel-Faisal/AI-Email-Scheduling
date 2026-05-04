@@ -1,0 +1,28 @@
+[
+  {
+    "id": "moqxtf1sxbdrd0uscvs",
+    "recipientEmail": "info.nabeel.faisal@gmail.com",
+    "subject": "test email",
+    "message": "this is a test mail\n\n---\nThis message was sent without AI enhancement due to API availability.",
+    "originalMessage": "this is a test mail",
+    "scheduleTime": "2026-05-04T08:30:00.000Z",
+    "status": "Sent",
+    "createdAt": "2026-05-04T08:28:26.608Z",
+    "sentAt": "2026-05-04T08:30:11.265Z",
+    "error": null,
+    "messageId": "<f09b9dca-bc48-f7c6-cebb-48cbb6f5f5df@gmail.com>"
+  },
+  {
+    "id": "moqxxy3xk3vkpgcecs",
+    "recipientEmail": "alishbajawed5@gmail.com",
+    "subject": "test email",
+    "message": "hey this is an ai emailer scheduler system made by nabeel faisal\n\n---\nThis message was sent without AI enhancement due to API availability.",
+    "originalMessage": "hey this is an ai emailer scheduler system made by nabeel faisal",
+    "scheduleTime": "2026-05-04T08:33:00.000Z",
+    "status": "Sent",
+    "createdAt": "2026-05-04T08:31:57.933Z",
+    "sentAt": "2026-05-04T08:33:11.277Z",
+    "error": null,
+    "messageId": "<d0f28ce6-97db-9117-7ff5-4cffdede0e49@gmail.com>"
+  }
+]

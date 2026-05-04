@@ -1,0 +1,32 @@
+
+🔧 EMAIL SERVICE CONFIGURATION
+================================
+Service: Gmail
+User: info.nabeel.faisal@gmail.com
+
+╔════════════════════════════════════════╗
+║   AI Email Scheduler Running           ║
+║   🚀 Server: http://localhost:3000  ║
+║   📧 Dashboard ready!                  ║
+╚════════════════════════════════════════╝
+  
+✅ Gmail service verified successfully!
+📧 Emails will be delivered to your Gmail inbox!
+
+Improving message with AI...
+⚠ AI service unavailable (quota exceeded or API error)
+Using original message without AI improvement
+Generating subject with AI...
+⚠ AI subject generation failed, using default
+Improving message with AI...
+⚠ AI service unavailable (quota exceeded or API error)
+Using original message without AI improvement
+
+📤 Sending email to info.nabeel.faisal@gmail.com...
+✅ Email sent to info.nabeel.faisal@gmail.com
+Improving message with AI...
+⚠ AI service unavailable (quota exceeded or API error)
+Using original message without AI improvement
+
+📤 Sending email to alishbajawed5@gmail.com...
+✅ Email sent to alishbajawed5@gmail.com
